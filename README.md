@@ -1,6 +1,8 @@
 # Palladio Studio
 
-Palladio Studio is a local-first architectural sandbox for creating and revisiting deeply detailed 3D properties. Each project contains one site and its buildings, interiors, landscaping, furnishings, materials, and atmosphere. The long-term application pairs a Windows Unreal Engine viewport with manual editing and a local design agent.
+Palladio Studio is a local-first design studio for architecture, interiors, products, vehicles, and other 3D studies. The existing property editor remains the home for sites and buildings, with its browser and Unreal workflow unchanged. Blender is a separate workspace for modeling and visual review; the two workspaces do not automatically synchronize scenes.
+
+See the [Blender workspace](docs/BLENDER_WORKSPACE.md) for the local Rust Blender MCP setup.
 
 ## Local AI, cleaner workspace and lighting
 
